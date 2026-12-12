@@ -1,6 +1,7 @@
-import {useState} from React
-
 export function Administrador(){
-
-
+    return(
+        <section>
+            
+        </section>
+    )
 }
