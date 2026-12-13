@@ -2,9 +2,13 @@ export function Checado(){
     return (
         <section>
             <div id="tarjeta-perfil">
-                <img src="" alt="" />
-                <p>Nombre de prueba</p>
-                <time>Viernes, 85 de Mayo</time>
+                <div>
+                    <img src="" alt="" />
+                    <p>Nombre de prueba</p>
+                    <time>Viernes, 85 de Mayo</time>
+                </div>
+
+                <button type="button"><img src="#" alt="Modo oscuro/claro" /></button>
             </div>
 
             <div id="checado">
