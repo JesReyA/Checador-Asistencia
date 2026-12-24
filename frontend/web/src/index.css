@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline{
   --color-text-p: var(--text-p);
@@ -67,8 +68,28 @@
   }
 }
 
+@keyframes float-icons {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  
+  33%{
+    transform: translate(30px, -45px) rotate(12deg);
+  }
+
+  66%{
+    transform: translate(-25px, 25px) rotate(-10deg);
+  }
+}
+
+.animate-float{
+  animation: float-icons ease-in-out infinite;
+}
+
 
 body {
   margin: 0;
 }
+
+
 

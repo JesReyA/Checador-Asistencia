@@ -5,7 +5,7 @@ function App() {
 
   return (
     <main>
-      <Checado></Checado>
+      <Login></Login>
     </main>
   )
 }
