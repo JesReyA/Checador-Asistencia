@@ -1,4 +1,4 @@
-export function Login() {
+export default function Login() {
     return(
         <section className="min-h-dvh min-w-full">
             <div id="datos-sesion">
