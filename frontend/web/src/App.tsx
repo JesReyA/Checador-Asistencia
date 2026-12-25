@@ -5,7 +5,8 @@ function App() {
 
   return (
     <main>
-      <Login></Login>
+      {/* <Login></Login> */}
+      <Checado></Checado>
     </main>
   )
 }
