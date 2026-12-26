@@ -5,8 +5,10 @@ import { UsersIcon } from "../components/icons/UsersIcon"
 import { LocationIcon } from "../components/icons/LocationIcon"
 import { FloatingIcons } from "../components/ui/FloatingIcons"
 import { RelojCiudad } from "../components/ui/RelojCiudad"
+import { useUbicacion } from "../components/ui/useUbicacion"
 
 export default function Checado(){
+    const {ubicacion, error, cargando, obtenerUbicacion} = useUbicacion()
     return (
         <section className="flex flex-col h-dvh justify-center  w-[80%] mx-auto items-center py-5 ">
             <FloatingIcons count={30}></FloatingIcons>
@@ -32,7 +34,7 @@ export default function Checado(){
 
                     <div className="flex items-center justify-center gap-1">
                         <LocationIcon className="h-5 fill-ambar-principal"/>
-                        <p className="text-text-s">Ubicación</p>
+                        <p className="text-text-s">Ubicacion</p>
                     </div>
                 </div>
 
