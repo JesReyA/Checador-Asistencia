@@ -1,10 +1,12 @@
-import React from "react";
-
 export default function NavAdminstrador(){
-    <nav className="md: fixed md: border-x-0 md: border-y-0 h-dvh">
+    <nav className="md:sticky md:top-0 md:shrink-0 md:h-dvh md:left-0">
         <ul>
             <li>Inicio</li>
-            <li>Registros</li>
+            <li>Checados</li>
+                <ul>
+                    <li>Registros</li>
+                    <li>Horas Extras</li>
+                </ul>
             <li>Trabajadores</li>
             <li>Reportes</li>
         </ul>
