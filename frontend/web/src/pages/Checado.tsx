@@ -5,7 +5,7 @@ import { UsersIcon } from "../components/icons/UsersIcon"
 import { LocationIcon } from "../components/icons/LocationIcon"
 import { FloatingIcons } from "../components/ui/FloatingIcons"
 import { RelojCiudad } from "../components/ui/RelojCiudad"
-import { useUbicacion } from "../components/ui/useUbicacion"
+import { useUbicacion } from "../hooks/useUbicacion"
 
 export default function Checado(){
     const {ubicacion, error, cargando, obtenerUbicacion} = useUbicacion()
